@@ -180,6 +180,11 @@ nav{display:none;}
 .map iframe{width:200px;height:200px;}
 }
   </style>
+
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>

@@ -110,6 +110,11 @@ textarea { resize:none; height:120px; }
 
 @media(max-width:768px){ header { padding:15px 30px; } }
 </style>
+
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>
