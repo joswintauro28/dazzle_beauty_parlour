@@ -178,6 +178,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       to { opacity: 1; transform: translateY(0); }
     }
   </style>
+
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 
 <body>
