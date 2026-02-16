@@ -69,6 +69,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+
   <style>
     * {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
 
